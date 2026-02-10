@@ -4,11 +4,8 @@ import DeviceActivity
 
 struct DashboardView: View {
     @Environment(\.modelContext) private var modelContext
-    @Query(
-        filter: #Predicate<DailyRecord> { _ in true },
-        sort: \DailyRecord.date,
-        order: .reverse
-    ) private var allRecords: [DailyRecord]
+    @Query(sort: \DailyRecord.date, order: .reverse)
+    private var allRecords: [DailyRecord]
     @Query private var goals: [Goal]
 
     private var todayRecord: DailyRecord? {

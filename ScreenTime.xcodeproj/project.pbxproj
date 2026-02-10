@@ -26,6 +26,9 @@
 		A10022 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10030; };
 		A10023 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10031; };
 		A10024 /* ScreenTimeWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D10002; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A10025 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10032; };
+		A10026 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10033; };
+		A10027 /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10034; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -75,6 +78,9 @@
 		B10023 /* ScreenTimeWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenTimeWidget.entitlements; sourceTree = "<group>"; };
 		B10030 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
 		B10031 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B10032 /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		B10033 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		B10034 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
 		D10001 /* ScreenTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		D10002 /* ScreenTimeWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenTimeWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -84,6 +90,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A10025 /* FamilyControls.framework in Frameworks */,
+				A10026 /* DeviceActivity.framework in Frameworks */,
+				A10027 /* Charts.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -188,6 +197,9 @@
 			children = (
 				B10030 /* WidgetKit.framework */,
 				B10031 /* SwiftUI.framework */,
+				B10032 /* FamilyControls.framework */,
+				B10033 /* DeviceActivity.framework */,
+				B10034 /* Charts.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
