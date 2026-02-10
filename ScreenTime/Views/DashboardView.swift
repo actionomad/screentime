@@ -1,6 +1,5 @@
 import SwiftUI
 import SwiftData
-import DeviceActivity
 
 struct DashboardView: View {
     @Environment(\.modelContext) private var modelContext
@@ -41,10 +40,6 @@ struct DashboardView: View {
                     .padding(.horizontal)
 
                     weekSummarySection
-
-                    DeviceActivityReport(.totalActivity)
-                        .frame(height: 300)
-                        .padding(.horizontal)
                 }
                 .padding(.vertical)
             }
@@ -104,10 +99,6 @@ struct DashboardView: View {
     private func maxScreenTime(in records: [DailyRecord]) -> Int {
         max(records.map(\.totalScreenTimeMinutes).max() ?? 1, 1)
     }
-}
-
-extension DeviceActivityReport.Context {
-    static let totalActivity = Self("Total Activity")
 }
 
 // MARK: - Subviews

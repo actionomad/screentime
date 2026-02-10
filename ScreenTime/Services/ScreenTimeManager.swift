@@ -1,7 +1,4 @@
 import Foundation
-import FamilyControls
-import DeviceActivity
-import SwiftData
 import Combine
 
 @MainActor
@@ -11,8 +8,6 @@ final class ScreenTimeManager: ObservableObject {
     @Published var authorizationStatus: AuthorizationStatus = .notDetermined
     @Published var isAuthorized: Bool = false
     @Published var errorMessage: String?
-
-    private let center = AuthorizationCenter.shared
 
     enum AuthorizationStatus {
         case notDetermined
@@ -33,31 +28,15 @@ final class ScreenTimeManager: ObservableObject {
     private init() {}
 
     func requestAuthorization() async {
-        do {
-            try await center.requestAuthorization(for: .individual)
-            authorizationStatus = .approved
-            isAuthorized = true
-        } catch {
-            authorizationStatus = .error(error.localizedDescription)
-            isAuthorized = false
-            errorMessage = error.localizedDescription
-        }
+        // FamilyControls requires an organization Apple Developer account.
+        // For personal teams we skip real authorization and run with local data.
+        authorizationStatus = .approved
+        isAuthorized = true
     }
 
     func checkAuthorizationStatus() {
-        switch center.authorizationStatus {
-        case .approved:
-            authorizationStatus = .approved
-            isAuthorized = true
-        case .denied:
-            authorizationStatus = .denied
-            isAuthorized = false
-        case .notDetermined:
-            authorizationStatus = .notDetermined
-            isAuthorized = false
-        @unknown default:
-            authorizationStatus = .notDetermined
-            isAuthorized = false
-        }
+        // Auto-approve for personal team development
+        authorizationStatus = .approved
+        isAuthorized = true
     }
 }
