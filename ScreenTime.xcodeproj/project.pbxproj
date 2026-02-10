@@ -7,48 +7,48 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		A10001 /* ScreenTimeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10001; };
-		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10002; };
-		A10003 /* DailyRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10003; };
-		A10004 /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10004; };
-		A10005 /* ScreenTimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10005; };
-		A10006 /* DeviceActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10006; };
-		A10007 /* RecordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10007; };
-		A10008 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10008; };
-		A10009 /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10009; };
-		A10010 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10010; };
-		A10011 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10011; };
-		A10012 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10012; };
-		A10013 /* GoalProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10013; };
-		A10014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B10014; };
-		A10020 /* ScreenTimeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10020; };
-		A10021 /* ScreenTimeWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10021; };
-		A10022 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10030; };
-		A10023 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10031; };
-		A10024 /* ScreenTimeWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = D10002; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
-		A10025 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10032; };
-		A10026 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10033; };
-		A10027 /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B10034; };
+		E7F0B4A21C0D5E3F00000001 /* ScreenTimeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100001; };
+		E7F0B4A21C0D5E3F00000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100002; };
+		E7F0B4A21C0D5E3F00000003 /* DailyRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100003; };
+		E7F0B4A21C0D5E3F00000004 /* Goal.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100004; };
+		E7F0B4A21C0D5E3F00000005 /* ScreenTimeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100005; };
+		E7F0B4A21C0D5E3F00000006 /* DeviceActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100006; };
+		E7F0B4A21C0D5E3F00000007 /* RecordStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100007; };
+		E7F0B4A21C0D5E3F00000008 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100008; };
+		E7F0B4A21C0D5E3F00000009 /* TrendsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100009; };
+		E7F0B4A21C0D5E3F00000010 /* GoalsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100010; };
+		E7F0B4A21C0D5E3F00000011 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100011; };
+		E7F0B4A21C0D5E3F00000012 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100012; };
+		E7F0B4A21C0D5E3F00000013 /* GoalProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100013; };
+		E7F0B4A21C0D5E3F00000014 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100014; };
+		E7F0B4A21C0D5E3F00000020 /* ScreenTimeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100020; };
+		E7F0B4A21C0D5E3F00000021 /* ScreenTimeWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100021; };
+		E7F0B4A21C0D5E3F00000022 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100030; };
+		E7F0B4A21C0D5E3F00000023 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100031; };
+		E7F0B4A21C0D5E3F00000024 /* ScreenTimeWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00D00002; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		E7F0B4A21C0D5E3F00000025 /* FamilyControls.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100032; };
+		E7F0B4A21C0D5E3F00000026 /* DeviceActivity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100033; };
+		E7F0B4A21C0D5E3F00000027 /* Charts.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E7F0B4A21C0D5E3F00100034; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		C10001 /* PBXContainerItemProxy */ = {
+		E7F0B4A21C0D5E3F00C00001 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = E10001;
+			containerPortal = E7F0B4A21C0D5E3F00E00001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = D10002;
+			remoteGlobalIDString = E7F0B4A21C0D5E3F00D00002;
 			remoteInfo = ScreenTimeWidgetExtension;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		F10001 /* Embed Foundation Extensions */ = {
+		E7F0B4A21C0D5E3F00F10001 /* Embed Foundation Extensions */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				A10024 /* ScreenTimeWidgetExtension.appex in Embed Foundation Extensions */,
+				E7F0B4A21C0D5E3F00000024 /* ScreenTimeWidgetExtension.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -56,159 +56,159 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		B10001 /* ScreenTimeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeApp.swift; sourceTree = "<group>"; };
-		B10002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
-		B10003 /* DailyRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyRecord.swift; sourceTree = "<group>"; };
-		B10004 /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
-		B10005 /* ScreenTimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeManager.swift; sourceTree = "<group>"; };
-		B10006 /* DeviceActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityService.swift; sourceTree = "<group>"; };
-		B10007 /* RecordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordStore.swift; sourceTree = "<group>"; };
-		B10008 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
-		B10009 /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
-		B10010 /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
-		B10011 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
-		B10012 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
-		B10013 /* GoalProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalProgressBar.swift; sourceTree = "<group>"; };
-		B10014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		B10015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		B10016 /* ScreenTime.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenTime.entitlements; sourceTree = "<group>"; };
-		B10020 /* ScreenTimeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeWidget.swift; sourceTree = "<group>"; };
-		B10021 /* ScreenTimeWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeWidgetBundle.swift; sourceTree = "<group>"; };
-		B10022 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		B10023 /* ScreenTimeWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenTimeWidget.entitlements; sourceTree = "<group>"; };
-		B10030 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
-		B10031 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
-		B10032 /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
-		B10033 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
-		B10034 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
-		D10001 /* ScreenTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		D10002 /* ScreenTimeWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenTimeWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7F0B4A21C0D5E3F00100001 /* ScreenTimeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeApp.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100003 /* DailyRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyRecord.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100004 /* Goal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Goal.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100005 /* ScreenTimeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeManager.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100006 /* DeviceActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceActivityService.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100007 /* RecordStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecordStore.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100008 /* DashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100009 /* TrendsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrendsView.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100010 /* GoalsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalsView.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100011 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100012 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100013 /* GoalProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoalProgressBar.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100014 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100016 /* ScreenTime.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenTime.entitlements; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100020 /* ScreenTimeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeWidget.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100021 /* ScreenTimeWidgetBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeWidgetBundle.swift; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100022 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100023 /* ScreenTimeWidget.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = ScreenTimeWidget.entitlements; sourceTree = "<group>"; };
+		E7F0B4A21C0D5E3F00100030 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		E7F0B4A21C0D5E3F00100031 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		E7F0B4A21C0D5E3F00100032 /* FamilyControls.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = FamilyControls.framework; path = System/Library/Frameworks/FamilyControls.framework; sourceTree = SDKROOT; };
+		E7F0B4A21C0D5E3F00100033 /* DeviceActivity.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = DeviceActivity.framework; path = System/Library/Frameworks/DeviceActivity.framework; sourceTree = SDKROOT; };
+		E7F0B4A21C0D5E3F00100034 /* Charts.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Charts.framework; path = System/Library/Frameworks/Charts.framework; sourceTree = SDKROOT; };
+		E7F0B4A21C0D5E3F00D00001 /* ScreenTime.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ScreenTime.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E7F0B4A21C0D5E3F00D00002 /* ScreenTimeWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ScreenTimeWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		F20001 /* Frameworks */ = {
+		E7F0B4A21C0D5E3F00F20001 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10025 /* FamilyControls.framework in Frameworks */,
-				A10026 /* DeviceActivity.framework in Frameworks */,
-				A10027 /* Charts.framework in Frameworks */,
+				E7F0B4A21C0D5E3F00000025 /* FamilyControls.framework in Frameworks */,
+				E7F0B4A21C0D5E3F00000026 /* DeviceActivity.framework in Frameworks */,
+				E7F0B4A21C0D5E3F00000027 /* Charts.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F20002 /* Frameworks */ = {
+		E7F0B4A21C0D5E3F00F20002 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10022 /* WidgetKit.framework in Frameworks */,
-				A10023 /* SwiftUI.framework in Frameworks */,
+				E7F0B4A21C0D5E3F00000022 /* WidgetKit.framework in Frameworks */,
+				E7F0B4A21C0D5E3F00000023 /* SwiftUI.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		G10001 = {
+		E7F0B4A21C0D5E3F00A00001 = {
 			isa = PBXGroup;
 			children = (
-				G10002 /* ScreenTime */,
-				G10008 /* ScreenTimeWidget */,
-				G10009 /* Frameworks */,
-				G10010 /* Products */,
+				E7F0B4A21C0D5E3F00A00002 /* ScreenTime */,
+				E7F0B4A21C0D5E3F00A00008 /* ScreenTimeWidget */,
+				E7F0B4A21C0D5E3F00A00009 /* Frameworks */,
+				E7F0B4A21C0D5E3F00A00010 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		G10002 /* ScreenTime */ = {
+		E7F0B4A21C0D5E3F00A00002 /* ScreenTime */ = {
 			isa = PBXGroup;
 			children = (
-				G10003 /* ScreenTimeApp */,
-				G10004 /* Models */,
-				G10005 /* Services */,
-				G10006 /* Views */,
-				B10014 /* Assets.xcassets */,
-				B10015 /* Info.plist */,
-				B10016 /* ScreenTime.entitlements */,
+				E7F0B4A21C0D5E3F00A00003 /* ScreenTimeApp */,
+				E7F0B4A21C0D5E3F00A00004 /* Models */,
+				E7F0B4A21C0D5E3F00A00005 /* Services */,
+				E7F0B4A21C0D5E3F00A00006 /* Views */,
+				E7F0B4A21C0D5E3F00100014 /* Assets.xcassets */,
+				E7F0B4A21C0D5E3F00100015 /* Info.plist */,
+				E7F0B4A21C0D5E3F00100016 /* ScreenTime.entitlements */,
 			);
 			path = ScreenTime;
 			sourceTree = "<group>";
 		};
-		G10003 /* ScreenTimeApp */ = {
+		E7F0B4A21C0D5E3F00A00003 /* ScreenTimeApp */ = {
 			isa = PBXGroup;
 			children = (
-				B10001 /* ScreenTimeApp.swift */,
+				E7F0B4A21C0D5E3F00100001 /* ScreenTimeApp.swift */,
 			);
 			path = ScreenTimeApp;
 			sourceTree = "<group>";
 		};
-		G10004 /* Models */ = {
+		E7F0B4A21C0D5E3F00A00004 /* Models */ = {
 			isa = PBXGroup;
 			children = (
-				B10003 /* DailyRecord.swift */,
-				B10004 /* Goal.swift */,
+				E7F0B4A21C0D5E3F00100003 /* DailyRecord.swift */,
+				E7F0B4A21C0D5E3F00100004 /* Goal.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
 		};
-		G10005 /* Services */ = {
+		E7F0B4A21C0D5E3F00A00005 /* Services */ = {
 			isa = PBXGroup;
 			children = (
-				B10005 /* ScreenTimeManager.swift */,
-				B10006 /* DeviceActivityService.swift */,
-				B10007 /* RecordStore.swift */,
+				E7F0B4A21C0D5E3F00100005 /* ScreenTimeManager.swift */,
+				E7F0B4A21C0D5E3F00100006 /* DeviceActivityService.swift */,
+				E7F0B4A21C0D5E3F00100007 /* RecordStore.swift */,
 			);
 			path = Services;
 			sourceTree = "<group>";
 		};
-		G10006 /* Views */ = {
+		E7F0B4A21C0D5E3F00A00006 /* Views */ = {
 			isa = PBXGroup;
 			children = (
-				B10002 /* ContentView.swift */,
-				B10008 /* DashboardView.swift */,
-				B10009 /* TrendsView.swift */,
-				B10010 /* GoalsView.swift */,
-				B10011 /* MainTabView.swift */,
-				B10012 /* OnboardingView.swift */,
-				G10007 /* Components */,
+				E7F0B4A21C0D5E3F00100002 /* ContentView.swift */,
+				E7F0B4A21C0D5E3F00100008 /* DashboardView.swift */,
+				E7F0B4A21C0D5E3F00100009 /* TrendsView.swift */,
+				E7F0B4A21C0D5E3F00100010 /* GoalsView.swift */,
+				E7F0B4A21C0D5E3F00100011 /* MainTabView.swift */,
+				E7F0B4A21C0D5E3F00100012 /* OnboardingView.swift */,
+				E7F0B4A21C0D5E3F00A00007 /* Components */,
 			);
 			path = Views;
 			sourceTree = "<group>";
 		};
-		G10007 /* Components */ = {
+		E7F0B4A21C0D5E3F00A00007 /* Components */ = {
 			isa = PBXGroup;
 			children = (
-				B10013 /* GoalProgressBar.swift */,
+				E7F0B4A21C0D5E3F00100013 /* GoalProgressBar.swift */,
 			);
 			path = Components;
 			sourceTree = "<group>";
 		};
-		G10008 /* ScreenTimeWidget */ = {
+		E7F0B4A21C0D5E3F00A00008 /* ScreenTimeWidget */ = {
 			isa = PBXGroup;
 			children = (
-				B10020 /* ScreenTimeWidget.swift */,
-				B10021 /* ScreenTimeWidgetBundle.swift */,
-				B10022 /* Info.plist */,
-				B10023 /* ScreenTimeWidget.entitlements */,
+				E7F0B4A21C0D5E3F00100020 /* ScreenTimeWidget.swift */,
+				E7F0B4A21C0D5E3F00100021 /* ScreenTimeWidgetBundle.swift */,
+				E7F0B4A21C0D5E3F00100022 /* Info.plist */,
+				E7F0B4A21C0D5E3F00100023 /* ScreenTimeWidget.entitlements */,
 			);
 			path = ScreenTimeWidget;
 			sourceTree = "<group>";
 		};
-		G10009 /* Frameworks */ = {
+		E7F0B4A21C0D5E3F00A00009 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				B10030 /* WidgetKit.framework */,
-				B10031 /* SwiftUI.framework */,
-				B10032 /* FamilyControls.framework */,
-				B10033 /* DeviceActivity.framework */,
-				B10034 /* Charts.framework */,
+				E7F0B4A21C0D5E3F00100030 /* WidgetKit.framework */,
+				E7F0B4A21C0D5E3F00100031 /* SwiftUI.framework */,
+				E7F0B4A21C0D5E3F00100032 /* FamilyControls.framework */,
+				E7F0B4A21C0D5E3F00100033 /* DeviceActivity.framework */,
+				E7F0B4A21C0D5E3F00100034 /* Charts.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		G10010 /* Products */ = {
+		E7F0B4A21C0D5E3F00A00010 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				D10001 /* ScreenTime.app */,
-				D10002 /* ScreenTimeWidgetExtension.appex */,
+				E7F0B4A21C0D5E3F00D00001 /* ScreenTime.app */,
+				E7F0B4A21C0D5E3F00D00002 /* ScreenTimeWidgetExtension.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -216,31 +216,31 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		T10001 /* ScreenTime */ = {
+		E7F0B4A21C0D5E3F00B00001 /* ScreenTime */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = X10003;
+			buildConfigurationList = E7F0B4A21C0D5E3F00500003 /* Build configuration list for PBXNativeTarget "ScreenTime" */;
 			buildPhases = (
-				S10001 /* Sources */,
-				R10001 /* Resources */,
-				F20001 /* Frameworks */,
-				F10001 /* Embed Foundation Extensions */,
+				E7F0B4A21C0D5E3F00300001 /* Sources */,
+				E7F0B4A21C0D5E3F00400001 /* Resources */,
+				E7F0B4A21C0D5E3F00F20001 /* Frameworks */,
+				E7F0B4A21C0D5E3F00F10001 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				DEP10001,
+				E7F0B4A21C0D5E3F00700001 /* PBXTargetDependency */,
 			);
 			name = ScreenTime;
 			productName = ScreenTime;
-			productReference = D10001;
+			productReference = E7F0B4A21C0D5E3F00D00001 /* ScreenTime.app */;
 			productType = "com.apple.product-type.application";
 		};
-		T10002 /* ScreenTimeWidgetExtension */ = {
+		E7F0B4A21C0D5E3F00B00002 /* ScreenTimeWidgetExtension */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = X10004;
+			buildConfigurationList = E7F0B4A21C0D5E3F00500004 /* Build configuration list for PBXNativeTarget "ScreenTimeWidgetExtension" */;
 			buildPhases = (
-				S10002 /* Sources */,
-				F20002 /* Frameworks */,
+				E7F0B4A21C0D5E3F00300002 /* Sources */,
+				E7F0B4A21C0D5E3F00F20002 /* Frameworks */,
 			);
 			buildRules = (
 			);
@@ -248,28 +248,28 @@
 			);
 			name = ScreenTimeWidgetExtension;
 			productName = ScreenTimeWidgetExtension;
-			productReference = D10002;
+			productReference = E7F0B4A21C0D5E3F00D00002 /* ScreenTimeWidgetExtension.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		E10001 /* Project object */ = {
+		E7F0B4A21C0D5E3F00E00001 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 1540;
 				LastUpgradeCheck = 1540;
 				TargetAttributes = {
-					T10001 = {
+					E7F0B4A21C0D5E3F00B00001 = {
 						CreatedOnToolsVersion = 15.4;
 					};
-					T10002 = {
+					E7F0B4A21C0D5E3F00B00002 = {
 						CreatedOnToolsVersion = 15.4;
 					};
 				};
 			};
-			buildConfigurationList = X10001;
+			buildConfigurationList = E7F0B4A21C0D5E3F00500001 /* Build configuration list for PBXProject "ScreenTime" */;
 			compatibilityVersion = "Xcode 14.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -277,70 +277,70 @@
 				en,
 				Base,
 			);
-			mainGroup = G10001;
-			productRefGroup = G10010 /* Products */;
+			mainGroup = E7F0B4A21C0D5E3F00A00001;
+			productRefGroup = E7F0B4A21C0D5E3F00A00010 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				T10001 /* ScreenTime */,
-				T10002 /* ScreenTimeWidgetExtension */,
+				E7F0B4A21C0D5E3F00B00001 /* ScreenTime */,
+				E7F0B4A21C0D5E3F00B00002 /* ScreenTimeWidgetExtension */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		R10001 /* Resources */ = {
+		E7F0B4A21C0D5E3F00400001 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10014 /* Assets.xcassets in Resources */,
+				E7F0B4A21C0D5E3F00000014 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		S10001 /* Sources */ = {
+		E7F0B4A21C0D5E3F00300001 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10001 /* ScreenTimeApp.swift in Sources */,
-				A10002 /* ContentView.swift in Sources */,
-				A10003 /* DailyRecord.swift in Sources */,
-				A10004 /* Goal.swift in Sources */,
-				A10005 /* ScreenTimeManager.swift in Sources */,
-				A10006 /* DeviceActivityService.swift in Sources */,
-				A10007 /* RecordStore.swift in Sources */,
-				A10008 /* DashboardView.swift in Sources */,
-				A10009 /* TrendsView.swift in Sources */,
-				A10010 /* GoalsView.swift in Sources */,
-				A10011 /* MainTabView.swift in Sources */,
-				A10012 /* OnboardingView.swift in Sources */,
-				A10013 /* GoalProgressBar.swift in Sources */,
+				E7F0B4A21C0D5E3F00000001 /* ScreenTimeApp.swift in Sources */,
+				E7F0B4A21C0D5E3F00000002 /* ContentView.swift in Sources */,
+				E7F0B4A21C0D5E3F00000003 /* DailyRecord.swift in Sources */,
+				E7F0B4A21C0D5E3F00000004 /* Goal.swift in Sources */,
+				E7F0B4A21C0D5E3F00000005 /* ScreenTimeManager.swift in Sources */,
+				E7F0B4A21C0D5E3F00000006 /* DeviceActivityService.swift in Sources */,
+				E7F0B4A21C0D5E3F00000007 /* RecordStore.swift in Sources */,
+				E7F0B4A21C0D5E3F00000008 /* DashboardView.swift in Sources */,
+				E7F0B4A21C0D5E3F00000009 /* TrendsView.swift in Sources */,
+				E7F0B4A21C0D5E3F00000010 /* GoalsView.swift in Sources */,
+				E7F0B4A21C0D5E3F00000011 /* MainTabView.swift in Sources */,
+				E7F0B4A21C0D5E3F00000012 /* OnboardingView.swift in Sources */,
+				E7F0B4A21C0D5E3F00000013 /* GoalProgressBar.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		S10002 /* Sources */ = {
+		E7F0B4A21C0D5E3F00300002 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10020 /* ScreenTimeWidget.swift in Sources */,
-				A10021 /* ScreenTimeWidgetBundle.swift in Sources */,
+				E7F0B4A21C0D5E3F00000020 /* ScreenTimeWidget.swift in Sources */,
+				E7F0B4A21C0D5E3F00000021 /* ScreenTimeWidgetBundle.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		DEP10001 /* PBXTargetDependency */ = {
+		E7F0B4A21C0D5E3F00700001 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = T10002;
-			targetProxy = C10001;
+			target = E7F0B4A21C0D5E3F00B00002 /* ScreenTimeWidgetExtension */;
+			targetProxy = E7F0B4A21C0D5E3F00C00001 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		X20001 /* Debug */ = {
+		E7F0B4A21C0D5E3F00600001 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -371,7 +371,7 @@
 			};
 			name = Debug;
 		};
-		X20002 /* Release */ = {
+		E7F0B4A21C0D5E3F00600002 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -395,7 +395,7 @@
 			};
 			name = Release;
 		};
-		X20003 /* Debug */ = {
+		E7F0B4A21C0D5E3F00600003 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -424,7 +424,7 @@
 			};
 			name = Debug;
 		};
-		X20004 /* Release */ = {
+		E7F0B4A21C0D5E3F00600004 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -453,7 +453,7 @@
 			};
 			name = Release;
 		};
-		X20005 /* Debug */ = {
+		E7F0B4A21C0D5E3F00600005 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = ScreenTimeWidget/ScreenTimeWidget.entitlements;
@@ -479,7 +479,7 @@
 			};
 			name = Debug;
 		};
-		X20006 /* Release */ = {
+		E7F0B4A21C0D5E3F00600006 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = ScreenTimeWidget/ScreenTimeWidget.entitlements;
@@ -508,29 +508,29 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		X10001 /* Build configuration list for PBXProject */ = {
+		E7F0B4A21C0D5E3F00500001 /* Build configuration list for PBXProject "ScreenTime" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				X20001 /* Debug */,
-				X20002 /* Release */,
+				E7F0B4A21C0D5E3F00600001 /* Debug */,
+				E7F0B4A21C0D5E3F00600002 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		X10003 /* Build configuration list for PBXNativeTarget "ScreenTime" */ = {
+		E7F0B4A21C0D5E3F00500003 /* Build configuration list for PBXNativeTarget "ScreenTime" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				X20003 /* Debug */,
-				X20004 /* Release */,
+				E7F0B4A21C0D5E3F00600003 /* Debug */,
+				E7F0B4A21C0D5E3F00600004 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		X10004 /* Build configuration list for PBXNativeTarget "ScreenTimeWidgetExtension" */ = {
+		E7F0B4A21C0D5E3F00500004 /* Build configuration list for PBXNativeTarget "ScreenTimeWidgetExtension" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				X20005 /* Debug */,
-				X20006 /* Release */,
+				E7F0B4A21C0D5E3F00600005 /* Debug */,
+				E7F0B4A21C0D5E3F00600006 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -538,5 +538,5 @@
 /* End XCConfigurationList section */
 
 	};
-	rootObject = E10001 /* Project object */;
+	rootObject = E7F0B4A21C0D5E3F00E00001 /* Project object */;
 }
