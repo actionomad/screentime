@@ -36,7 +36,7 @@
 			isa = PBXContainerItemProxy;
 			containerPortal = E7F0B4A21C0D5E3F00E00001 /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = E7F0B4A21C0D5E3F00D00002;
+			remoteGlobalIDString = E7F0B4A21C0D5E3F00B00002;
 			remoteInfo = ScreenTimeWidgetExtension;
 		};
 /* End PBXContainerItemProxy section */
